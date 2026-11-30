@@ -1,10 +1,8 @@
 <div align="center">
 
-# Jemima Manwana
+<img src="assets/hero.svg" width="100%" alt="Jemima Manwana. Software engineer, founder of JayTech Digital and Tirelomate. Web, mobile and AI products for Southern Africa, built from Gaborone and Maseru.">
 
-**Software engineer · Founder of JayTech Digital & Tirelomate · Hackathon winner**
-
-Web, mobile and AI products for Southern Africa · Gaborone 🇧🇼 · Maseru 🇱🇸
+<sub>🏆 Hackathon winner &nbsp;·&nbsp; Gaborone 🇧🇼 &nbsp;⇄&nbsp; Maseru 🇱🇸</sub>
 
 [Email](mailto:jemimamanwana288@gmail.com) · [GitHub](https://github.com/jemimamanwana) · [Tirelomate](https://tirelomate.vercel.app)
 
@@ -111,9 +109,7 @@ flowchart LR
 
 ## Stack
 
-- **Languages and frameworks:** JavaScript · TypeScript · Python · Dart · PHP · React · React Native (Expo) · Flutter · Node.js / Express · FastAPI
-- **AI and data:** PyTorch · computer vision · Chart.js · LLM integrations
-- **Data, cloud and tools:** PostgreSQL · Supabase · MySQL · Docker · Linux · Vercel · Git
+<img src="assets/stack.svg" width="100%" alt="Languages and frameworks: JavaScript, TypeScript, Python, Dart, PHP, React, React Native (Expo), Flutter, Node.js / Express, FastAPI. AI and data: PyTorch, computer vision, LLM integrations, Chart.js. Data, cloud and tools: PostgreSQL, Supabase, MySQL, Docker, Linux, Vercel, Git.">
 
 ## Certifications
 

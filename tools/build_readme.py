@@ -2,7 +2,7 @@
 
     python tools/build_readme.py
 
-Rebuilds assets/results.svg and replaces everything between the network markers
+Rebuilds assets/hero.svg, assets/results.svg, assets/stack.svg and replaces everything between the network markers
 with a fresh Mermaid block. Refresh tools/descriptions.json first when repo
 descriptions change:  gh repo list jemimamanwana --limit 200 --visibility public --json name,description
 """
@@ -11,12 +11,13 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
-import build_carousel, build_network
+import build_carousel, build_hero, build_network, build_stack
 
 ROOT = HERE.parent
 readme = ROOT / "README.md"
 (ROOT / "assets").mkdir(exist_ok=True)
-(ROOT / "assets" / "results.svg").write_text(build_carousel.svg(), encoding="utf-8")
+for name, mod in (("hero", build_hero), ("results", build_carousel), ("stack", build_stack)):
+    (ROOT / "assets" / f"{name}.svg").write_text(mod.svg(), encoding="utf-8")
 
 block = "```mermaid\n" + build_network.mermaid() + "```"
 assert len(block) < 50_000, f"Mermaid block is {len(block)} chars; GitHub's limit is 50,000"
