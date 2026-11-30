@@ -10,11 +10,7 @@ Web, mobile and AI products for Southern Africa · Gaborone 🇧🇼 · Maseru �
 
 </div>
 
-BSc Computer Science, University of Botswana (Second Class Upper, 5.0 GPA in my final semester while
-playing college basketball). I run JayTech Digital, a web and mobile studio serving clients in
-Lesotho and Botswana, and I'm building Tirelomate, a gig-economy marketplace for Botswana youth
-selected for the MASA Innovation Fund. Before that I spent a year on the Isokan Project working on
-zero-knowledge proof circuits. I build to solve real problems at home, and I test my ideas at hackathons.
+BSc Computer Science, University of Botswana. I build to solve real problems at home, and I test my ideas at hackathons.
 
 ## Competition results
 
@@ -27,7 +23,7 @@ zero-knowledge proof circuits. I build to solve real problems at home, and I tes
 | Result | Competition | Project |
 |---|---|---|
 | **1st place** | Cavista Hackathon 2026 | [GeneShield](https://genesheild.vercel.app) |
-| **Winner** | Absa GirlCode Hackathon | AgriHer |
+| **Winner** | Absa Bank Hackathon | 2025 |
 | **3rd place**, of 14 teams | Revenue Services Lesotho Taxathon 2026 | TaxGuard |
 | **Selected** | MASA Innovation Fund Programme | [Tirelomate](https://tirelomate.vercel.app) |
 
