@@ -21,7 +21,6 @@ HUBS = {
 # key, display name, main domain, other domains it belongs to, result (winners only)
 PROJECTS = [
     ("GeneShield", "GeneShield", "health", ["ai"], "1st place · Cavista Hackathon 2026"),
-    ("SurgicalMiniHospital", "Surgical Mini Hospital", "health", ["web", "security"], None),
 
     ("AgriHer", "AgriHer", "fintech", ["market"], "Winner · Absa GirlCode Hackathon"),
     ("TaxGuard", "TaxGuard", "fintech", ["ai"], "3rd of 14 teams · RSL Taxathon 2026"),
@@ -44,7 +43,6 @@ PROJECTS = [
 # Where a click on each project goes. Projects without a public link are not clickable.
 LINKS = {
     "GeneShield": "https://genesheild.vercel.app",
-    "SurgicalMiniHospital": "https://thesurgicalminihospital.com",
     "Tirelomate": "https://tirelomate.vercel.app",
     "gas-remote": "https://github.com/jemimamanwana/gas-remote",
     "CookingWithJay": "https://cooking-with-jay.vercel.app",
@@ -54,7 +52,6 @@ LINKS = {
 # One-line captions shown when hovering a project.
 CAPTIONS = {
     "GeneShield": "Genetic-risk health platform, built as team lead in my final semester while playing college basketball.",
-    "SurgicalMiniHospital": "Live consultation booking and staff dashboard for a Maseru surgical clinic: Node.js, Express, PostgreSQL, role-based access, OWASP Top 10 controls and an audit trail.",
     "AgriHer": "Digital platform for women agripreneurs in Botswana: market intelligence, a buyer marketplace, working capital and a unified wallet.",
     "TaxGuard": "Flags multinational tax evasion and refund abuse for Revenue Services Lesotho, built with an economist teammate.",
     "Tirelomate": "My startup: a gig-economy marketplace connecting Botswana youth to paid services, with AI matching. Selected for the MASA Innovation Fund.",
