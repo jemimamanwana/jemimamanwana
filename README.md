@@ -54,7 +54,7 @@ flowchart LR
   p3["Cooking with Jay<i>Recipe and cooking site.</i>"]:::pl
   p4["Calcagino Hamilton<i>Client website.</i>"]:::pr
   p5["GeneShield<i><b>1st place · Cavista Hackathon 2026</b>Genetic-risk health platform, built as team lead in my final semester while playing college basketball.</i>"]:::wr
-  p6["AgriHer<i><b>Winner · Absa GirlCode Hackathon</b>Digital platform for women agripreneurs in Botswana: market intelligence, a buyer marketplace, working capital and a unified wallet.</i>"]:::wl
+  p6["AgriHer<i><b>Winner · Absa Bank Hackathon 2025</b>Digital platform for women agripreneurs in Botswana: market intelligence, a buyer marketplace, working capital and a unified wallet.</i>"]:::wl
   p7["TaxGuard<i><b>3rd of 14 teams · RSL Taxathon 2026</b>Flags multinational tax evasion and refund abuse for Revenue Services Lesotho, built with an economist teammate.</i>"]:::wl
   p8["Tirelomate<i>My startup: a gig-economy marketplace connecting Botswana youth to paid services, with AI matching. Selected for the MASA Innovation Fund.</i>"]:::pr
   p9["G App<i>Flutter app for ordering cooking gas: cylinder ordering, real-time tracking and rider contact.</i>"]:::pr

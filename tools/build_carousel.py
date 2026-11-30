@@ -14,7 +14,7 @@ from projects import CLUSTERS
 # result, participants (when known), project, competition, domain key (see projects.CLUSTERS)
 RESULTS = [
     ("1st place", None, "GeneShield", "Cavista Hackathon 2026", "health"),
-    ("Winner", None, "AgriHer", "Absa GirlCode Hackathon", "fintech"),
+    ("Winner", None, "AgriHer", "Absa Bank Hackathon 2025", "fintech"),
     ("3rd place", "14 teams", "TaxGuard", "Revenue Services Lesotho Taxathon 2026", "fintech"),
     ("Selected", None, "Tirelomate", "MASA Innovation Fund Programme", "market"),
 ]

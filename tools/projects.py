@@ -22,7 +22,7 @@ HUBS = {
 PROJECTS = [
     ("GeneShield", "GeneShield", "health", ["ai"], "1st place · Cavista Hackathon 2026"),
 
-    ("AgriHer", "AgriHer", "fintech", ["market"], "Winner · Absa GirlCode Hackathon"),
+    ("AgriHer", "AgriHer", "fintech", ["market"], "Winner · Absa Bank Hackathon 2025"),
     ("TaxGuard", "TaxGuard", "fintech", ["ai"], "3rd of 14 teams · RSL Taxathon 2026"),
 
     ("Tirelomate", "Tirelomate", "market", ["ai"], None),
