@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="306" viewBox="0 0 880 306" role="img" aria-label="Competition results: 1st place, GeneShield; Winner, AgriHer; 3rd place (14 teams), TaxGuard; Selected, Tirelomate">
+<foreignObject width="880" height="306"><div xmlns="http://www.w3.org/1999/xhtml" class="stage"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+.stage{width:880px;height:306px;overflow:hidden;position:relative;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;background-color:#0b0f17;
+background-image:radial-gradient(ellipse 45% 60% at 50% 50%,#151c2b,transparent)}
+.world{position:absolute;left:50%;top:50%;perspective:1300px;perspective-origin:50% 40%}
+.ring{position:absolute;transform-style:preserve-3d;transform:translateZ(-470px)}
+.card{position:absolute;left:-150px;top:-111px;width:300px;height:222px;border-radius:4px;padding:20px 24px;
+background-color:#0d1117;background-image:radial-gradient(130% 100% at 0% 0%,var(--t),transparent 60%);
+border:1px solid #30363d;box-shadow:0 16px 40px #000c;overflow:hidden;animation:ring 12.8s cubic-bezier(.65,0,.35,1) infinite}
+.dom{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.dom span{width:9px;height:9px;border-radius:1px;background-color:var(--c)}
+.res{margin-top:16px;font-size:27px;font-weight:700;letter-spacing:-.01em;color:#f0f6fc;line-height:1.15}
+.crowd{margin-top:6px;font-size:13px;font-weight:600;letter-spacing:.04em;color:#8b949e}
+.proj{margin-top:12px;font-size:18px;font-weight:600;color:#e6edf3}
+.comp{margin-top:6px;font-size:14px;line-height:1.4;color:#8b949e}
+@keyframes ring{0.000%{transform:rotateY(0.00deg) translateZ(470px);opacity:1.000;filter:brightness(1.00)}18.000%{transform:rotateY(0.00deg) translateZ(470px);opacity:1.000;filter:brightness(1.00)}25.000%{transform:rotateY(-90.00deg) translateZ(470px);opacity:0.000;filter:brightness(0.68)}43.000%{transform:rotateY(-90.00deg) translateZ(470px);opacity:0.000;filter:brightness(0.68)}50.000%{transform:rotateY(-180.00deg) translateZ(470px);opacity:0.000;filter:brightness(0.35)}68.000%{transform:rotateY(-180.00deg) translateZ(470px);opacity:0.000;filter:brightness(0.35)}75.000%{transform:rotateY(90.00deg) translateZ(470px);opacity:0.000;filter:brightness(0.68)}93.000%{transform:rotateY(90.00deg) translateZ(470px);opacity:0.000;filter:brightness(0.68)}100.000%{transform:rotateY(0.00deg) translateZ(470px);opacity:1.000;filter:brightness(1.00)}}
+@media (prefers-reduced-motion:reduce){.card{animation-play-state:paused}}
+</style>
+<div class="world"><div class="ring">
+<div class="card" style="--c:#fb923c;--t:#fb923c1c;animation-delay:0.00s">
+<div class="dom"><span></span>Health tech</div><div class="res">1st place</div><div class="proj">GeneShield</div><div class="comp">Cavista Hackathon 2026</div></div>
+<div class="card" style="--c:#34d399;--t:#34d3991c;animation-delay:-9.60s">
+<div class="dom"><span></span>Fintech &amp; GovTech</div><div class="res">Winner</div><div class="proj">AgriHer</div><div class="comp">Absa GirlCode Hackathon</div></div>
+<div class="card" style="--c:#34d399;--t:#34d3991c;animation-delay:-6.40s">
+<div class="dom"><span></span>Fintech &amp; GovTech</div><div class="res">3rd place</div><div class="crowd">14 teams</div><div class="proj">TaxGuard</div><div class="comp">Revenue Services Lesotho Taxathon 2026</div></div>
+<div class="card" style="--c:#a78bfa;--t:#a78bfa1c;animation-delay:-3.20s">
+<div class="dom"><span></span>Marketplaces</div><div class="res">Selected</div><div class="proj">Tirelomate</div><div class="comp">MASA Innovation Fund Programme</div></div>
+</div></div></div></foreignObject></svg>
